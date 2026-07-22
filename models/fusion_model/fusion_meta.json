@@ -1,0 +1,24 @@
+{
+  "best_method": "Weighted Average",
+  "classes": [
+    "Acne",
+    "Combination Skin",
+    "Dry Skin",
+    "Enlarged Pores",
+    "Hyperpigmentation",
+    "Normal Skin",
+    "Oily Skin",
+    "Redness",
+    "Wrinkles"
+  ],
+  "input_dim": 18,
+  "input_description": "[image_probs (9), text_probs (9)] concatenated",
+  "weighted_average_weights": {
+    "image": 0.0,
+    "text": 1.0
+  },
+  "training_samples": 3600,
+  "test_accuracy": 1.0,
+  "test_macro_f1": 1.0,
+  "test_macro_roc_auc": 1.0
+}

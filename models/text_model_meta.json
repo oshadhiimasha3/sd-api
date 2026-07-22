@@ -1,0 +1,8 @@
+{
+  "model_type": "text",
+  "base_architecture": "distilbert-base-uncased",
+  "max_length": 128,
+  "concern_threshold": 0.5,
+  "num_main_classes": 9,
+  "num_concern_classes": 16
+}
